@@ -73,6 +73,12 @@ export const authorData: Author[] = [
     id: "servmeit",
     URL: "https://www.servmeit.co.nz",
   },
+  {
+    type: "organization",
+    name: "Blockonomics",
+    id: "blockonomics",
+    URL: "https://www.blockonomics.co",
+  },
 ];
 
 export function findAuthorByID(id: string): Author | undefined {
